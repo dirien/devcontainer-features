@@ -1,7 +1,7 @@
 
 # opencode (opencode)
 
-Installs opencode by SST with API keys configuration
+Installs opencode with API keys configuration
 
 ## Example Usage
 
@@ -15,7 +15,7 @@ Installs opencode by SST with API keys configuration
 
 | Options Id | Description | Type | Default Value |
 |-----|-----|-----|-----|
-| version | Version of opencode to install (e.g., 1.2.27). Set to 'latest' to fetch the latest version from GitHub. | string | latest |
+| version | Version of opencode to install (e.g., 1.18.16). Set to 'latest' to fetch the latest version from GitHub. | string | latest |
 
 
 
